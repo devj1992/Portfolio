@@ -1,188 +1,522 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Devin Jaramillo | Portfolio</title>
 
-    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#080810">
+    <meta name="description"
+          content="Devin Jaramillo's technology and software development portfolio. Exploring software engineering, artificial intelligence, and modern web development.">
+
+    <title>Devin Jaramillo | Technology Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css?v=2026-3">
+
+    <script src="./script.js?v=2026-3" defer></script>
 </head>
 
 <body>
 
-    <nav>
-        <div class="logo">Devin Jaramillo</div>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container nav-container">
 
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <section class="hero">
-
-        <h1>Future Software Developer</h1>
-
-        <p>
-            Building modern web applications with Python, Django, and JavaScript.
-        </p>
-
-        <a href="#projects" class="btn">
-            View My Work
-        </a>
-
-    </section>
-
-    <section id="about">
-
-    <h2>About Me</h2>
-
-    <p>
-        My name is Devin Jaramillo, and I am a technology professional
-        with a passion for software development, system administration,
-        and continuous learning. I enjoy solving complex problems,
-        building modern web applications, and exploring new technologies
-        that improve efficiency and user experience.
-    </p>
-
-    <p>
-        My technical experience includes Python development, Django web
-        applications, Linux administration, Windows environments,
-        PowerShell scripting, SQL databases, GitHub version control,
-        responsive web design, and user authentication systems. I am
-        committed to expanding my knowledge and applying technology to
-        create practical, scalable solutions.
-    </p>
-
-    <p>
-        Through hands-on projects, I have developed experience designing
-        secure applications, managing databases, troubleshooting systems,
-        and creating professional websites. I believe technology is most
-        effective when it simplifies challenges, improves productivity,
-        and creates meaningful experiences for users.
-    </p>
-
-</section>
-
-    <section id="skills">
-
-    <h2>Technical Skills</h2>
-
-    <div class="skill-grid">
-
-        <div class="card">Python</div>
-        <div class="card">Django</div>
-        <div class="card">HTML5</div>
-        <div class="card">CSS3</div>
-        <div class="card">JavaScript</div>
-
-        <div class="card">Linux</div>
-        <div class="card">Windows</div>
-        <div class="card">PowerShell</div>
-
-        <div class="card">Git</div>
-        <div class="card">GitHub</div>
-
-        <div class="card">SQL</div>
-        <div class="card">Database Design</div>
-
-        <div class="card">User Authentication</div>
-        <div class="card">Access Control</div>
-
-        <div class="card">Web Development</div>
-        <div class="card">Responsive Design</div>
-
-        <div class="card">Troubleshooting</div>
-        <div class="card">Technical Support</div>
-
-        <div class="card">Computer Hardware</div>
-        <div class="card">Software Installation</div>
-
-        <div class="card">Networking Fundamentals</div>
-        <div class="card">Version Control</div>
-
-    </div>
-
-</section>
-
-</section>
-
-    </section>
-
-    <section id="projects">
-
-        <h2>Featured Projects</h2>
-
-        <div class="project-card">
-            <h3>Learning Log Application</h3>
-
-            <p>
-                A Django web application allowing users to create,
-                organize, and manage learning topics while ensuring
-                secure data isolation between accounts.
-            </p>
-        </div>
-
-        <div class="project-card">
-            <h3>Personal Portfolio Website</h3>
-
-            <p>
-                A modern responsive portfolio built with HTML, CSS,
-                and JavaScript to showcase projects, experience,
-                and professional growth.
-            </p>
-        </div>
-
-        <div class="project-card">
-            <h3>Python Development Projects</h3>
-
-            <p>
-                Collection of Python projects focused on automation,
-                problem solving, and software development concepts.
-            </p>
-        </div>
-
-    </section>
-
-   <section id="contact">
-
-    <h2>Connect With Me</h2>
-
-    <p>
-        I'm always interested in connecting with fellow technology
-        professionals, developers, recruiters, and organizations
-        seeking passionate individuals who enjoy solving problems
-        and building innovative solutions.
-    </p>
-
-    <div class="contact-info">
-
-        <p>📧 Email: devj1992@nmsu.edu</p>
-
-        <p>
-            💻 GitHub:
-            <a href="https://github.com/devj1992" target="_blank">
-                github.com/devj1992
+            <a href="#home" class="logo" aria-label="Devin Jaramillo home">
+                DEVIN<span>.</span>
             </a>
-        </p>
 
-    </div>
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-controls="mainNav"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-</section>
+            <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link nav-contact">Contact Me</a>
+            </nav>
 
-    <footer>
+        </div>
+    </header>
 
-        <p>
-            © 2026 Devin Jaramillo
-        </p>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+
+            <div class="hero-glow"></div>
+
+            <div class="container hero-content">
+
+                <div class="availability-badge">
+                    <span class="status-dot"></span>
+                    TECHNOLOGY • DEVELOPMENT • INNOVATION
+                </div>
+
+                <p class="hero-eyebrow">
+                    HELLO, I'M
+                </p>
+
+                <h1>
+                    Devin <span>Jaramillo</span>
+                </h1>
+
+                <h2>
+                    Building What's
+                    <span class="gradient-text">Next.</span>
+                </h2>
+
+                <p class="hero-description">
+                    Technology Engineering Student &amp;
+                    Aspiring Software Developer
+                </p>
+
+                <p class="hero-summary">
+                    Exploring software engineering, artificial intelligence,
+                    and modern web technologies. Passionate about building
+                    innovative digital solutions that solve real-world problems.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Let's Connect
+                    </a>
+
+                </div>
+
+                <div class="hero-tech">
+                    <span>PYTHON</span>
+                    <span>JAVASCRIPT</span>
+                    <span>DJANGO</span>
+                    <span>AI &amp; TECHNOLOGY</span>
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span aria-hidden="true">↓</span>
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="section about-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        01 / ABOUT ME
+                    </span>
+
+                    <h2>
+                        Driven by <span class="gradient-text">Innovation.</span>
+                    </h2>
+
+                    <p>
+                        Technology, creativity, and problem-solving.
+                    </p>
+
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-text reveal">
+
+                        <h3>
+                            Engineering ideas into possibilities.
+                        </h3>
+
+                        <p>
+                            I'm Devin Jaramillo, a technology engineering
+                            student with a growing focus on software
+                            development, artificial intelligence,
+                            and emerging technologies.
+                        </p>
+
+                        <p>
+                            I'm interested in how technology can improve
+                            communities, create economic opportunities,
+                            and help solve meaningful challenges.
+                        </p>
+
+                        <p>
+                            My goal is to continue developing my technical
+                            knowledge while building practical projects
+                            that demonstrate creativity, problem-solving,
+                            and responsible innovation.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            Connect With Me
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                    </div>
+
+                    <div class="about-card reveal">
+
+                        <div class="card-top">
+                            <span class="card-dot"></span>
+                            DEVELOPER PROFILE
+                        </div>
+
+                        <div class="profile-monogram">
+                            DJ<span>.</span>
+                        </div>
+
+                        <h3>Devin Jaramillo</h3>
+
+                        <p>Technology Engineering Student</p>
+
+                        <div class="profile-divider"></div>
+
+                        <div class="profile-detail">
+                            <span>LOCATION</span>
+                            <strong>Albuquerque, New Mexico</strong>
+                        </div>
+
+                        <div class="profile-detail">
+                            <span>FOCUS</span>
+                            <strong>Software &amp; AI</strong>
+                        </div>
+
+                        <div class="profile-detail">
+                            <span>INTERESTS</span>
+                            <strong>Innovation &amp; Engineering</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section id="skills" class="section skills-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        02 / TECHNICAL SKILLS
+                    </span>
+
+                    <h2>
+                        My <span class="gradient-text">Tech Stack.</span>
+                    </h2>
+
+                    <p>
+                        Technologies I'm working with and exploring.
+                    </p>
+
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">Py</div>
+                        <h3>Python</h3>
+                        <p>
+                            Programming fundamentals, automation,
+                            and application development.
+                        </p>
+                        <span class="skill-category">PROGRAMMING</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>
+                            Interactive interfaces and modern
+                            web development.
+                        </p>
+                        <span class="skill-category">WEB DEVELOPMENT</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">Dj</div>
+                        <h3>Django</h3>
+                        <p>
+                            Exploring Python-based web applications
+                            and backend development.
+                        </p>
+                        <span class="skill-category">BACKEND</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">AI</div>
+                        <h3>Artificial Intelligence</h3>
+                        <p>
+                            AI applications, responsible innovation,
+                            and emerging technology.
+                        </p>
+                        <span class="skill-category">EMERGING TECH</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">&lt;/&gt;</div>
+                        <h3>HTML &amp; CSS</h3>
+                        <p>
+                            Responsive layouts, modern interfaces,
+                            and accessible web design.
+                        </p>
+                        <span class="skill-category">FRONTEND</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">Git</div>
+                        <h3>Git &amp; GitHub</h3>
+                        <p>
+                            Version control, source management,
+                            and project collaboration.
+                        </p>
+                        <span class="skill-category">DEVELOPER TOOLS</span>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section projects-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        03 / FEATURED WORK
+                    </span>
+
+                    <h2>
+                        Selected <span class="gradient-text">Projects.</span>
+                    </h2>
+
+                    <p>
+                        A look at my development journey and
+                        areas of technical exploration.
+                    </p>
+
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card reveal">
+
+                        <div class="project-visual visual-one">
+                            <span class="project-number">01</span>
+                            <div class="project-symbol">&lt;/&gt;</div>
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JAVASCRIPT</span>
+                            </div>
+
+                            <h3>Personal Portfolio</h3>
+
+                            <p>
+                                A responsive personal website showcasing
+                                my technology interests, skills,
+                                and development journey.
+                            </p>
+
+                            <a href="https://github.com/devj1992/Portfolio"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="project-link">
+                                View Repository ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-card reveal">
+
+                        <div class="project-visual visual-two">
+                            <span class="project-number">02</span>
+                            <div class="project-symbol">AI</div>
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-tags">
+                                <span>ARTIFICIAL INTELLIGENCE</span>
+                                <span>EXPLORATION</span>
+                            </div>
+
+                            <h3>AI Exploration</h3>
+
+                            <p>
+                                An area of ongoing learning focused on
+                                practical AI applications, responsible
+                                development, and emerging technologies.
+                            </p>
+
+                            <span class="project-status">
+                                LEARNING FOCUS
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-card reveal">
+
+                        <div class="project-visual visual-three">
+                            <span class="project-number">03</span>
+                            <div class="project-symbol">{ }</div>
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-tags">
+                                <span>PYTHON</span>
+                                <span>DJANGO</span>
+                                <span>WEB APPS</span>
+                            </div>
+
+                            <h3>Software Development</h3>
+
+                            <p>
+                                Building knowledge in application design,
+                                Python programming, and modern
+                                software development practices.
+                            </p>
+
+                            <span class="project-status">
+                                DEVELOPMENT FOCUS
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="projects-footer reveal">
+
+                    <a href="https://github.com/devj1992"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline">
+                        Explore My GitHub ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact-section">
+
+            <div class="container">
+
+                <div class="contact-box reveal">
+
+                    <span class="section-label">
+                        04 / GET IN TOUCH
+                    </span>
+
+                    <h2>
+                        Let's Build
+                        <span class="gradient-text">Something Great.</span>
+                    </h2>
+
+                    <p>
+                        Interested in technology, software development,
+                        artificial intelligence, or collaborating
+                        on innovative ideas? Let's connect.
+                    </p>
+
+                    <div class="contact-actions">
+
+                        <a href="https://github.com/devj1992"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-primary">
+                            Connect on GitHub ↗
+                        </a>
+
+                        <a href="#home" class="btn btn-outline">
+                            Back to Top ↑
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                DEVIN<span>.</span>
+            </a>
+
+            <p>
+                © <span id="currentYear">2026</span>
+                Devin Jaramillo. All rights reserved.
+            </p>
+
+            <a href="https://github.com/devj1992"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+        </div>
 
     </footer>
 
-    <script src="script.js"></script>
-
 </body>
-
 </html>
